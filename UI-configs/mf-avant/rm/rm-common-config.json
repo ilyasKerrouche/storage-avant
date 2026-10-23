@@ -1,7 +1,12 @@
 {
-   "name":"RuleManager",
-   "mf":"demf-rule-manager",
-   "assets": [
+  "name":"RuleManager",
+  "mf":"demf-rule-manager",
+  "assets": [
+     {
+      "type": "kpi",
+      "name": "KPI Manager",
+      "icon": "mdi-gauge"
+    },
     {
       "type": "flow",
       "name": "Mashup Flow",
@@ -11,14 +16,9 @@
       "type": "ngsi-ld",
       "name": "NGSI ENTITY",
       "icon": "mdi-vector-circle"
-    },
-    {
-      "type": "calendar-event",
-      "name": "Google Calendar",
-      "icon": "mdi-calendar-month"
     }
-   ],
-   "actions": [
+  ],
+  "actions": [
     {
       "type": "email",
       "name": "E-Mail",
@@ -38,6 +38,11 @@
       "type": "telegram",
       "name": "Telegram",
       "icon": "mdi-send-circle"
+    },
+    {
+      "type": "sse",
+      "name": "SSE",
+      "icon": "mdi-access-point"
     }
-   ]
+  ]
 }
